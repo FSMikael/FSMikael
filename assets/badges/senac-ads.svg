@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 28" width="184" height="28" role="img" aria-label="SENAC: ADS 24-26">
+  <rect x="0.5" y="0.5" width="183" height="27" rx="3" fill="#261509" stroke="#8a5a24" stroke-width="1" />
+  <rect x="82" y="1" width="101" height="26" rx="2" fill="#4d3319" />
+  <g transform="translate(9, 7)" fill="#f3d289">
+    <polygon points="7,1 14,5 7,9 0,5" />
+    <path d="M2.5 7.2v3.3c0 1.2 2 2.2 4.5 2.2s4.5-1 4.5-2.2V7.2L7 9.8 2.5 7.2Z" />
+  </g>
+  <text x="53" y="17.8" text-anchor="middle" font-family="Verdana, Geneva, 'Segoe UI', sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#f5ebd6">SENAC</text>
+  <text x="132.5" y="17.8" text-anchor="middle" font-family="Verdana, Geneva, 'Segoe UI', sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#f3d289">ADS 24-26</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214 28" width="214" height="28" role="img" aria-label="ROLE: FULL STACK DEV">
+  <rect x="0.5" y="0.5" width="213" height="27" rx="3" fill="#261509" stroke="#8a5a24" stroke-width="1" />
+  <rect x="74" y="1" width="139" height="26" rx="2" fill="#5c3818" />
+  <g transform="translate(10, 7)" fill="none" stroke="#f3d289" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="4,3 1,7 4,11" />
+    <polyline points="10,3 13,7 10,11" />
+    <line x1="8" y1="2" x2="6" y2="12" />
+  </g>
+  <text x="48" y="17.8" text-anchor="middle" font-family="Verdana, Geneva, 'Segoe UI', sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#f5ebd6">ROLE</text>
+  <text x="143.5" y="17.8" text-anchor="middle" font-family="Verdana, Geneva, 'Segoe UI', sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#f3d289">FULL STACK DEV</text>
+</svg>
