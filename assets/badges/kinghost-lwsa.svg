@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 28" width="184" height="28" role="img" aria-label="LWSA: KINGHOST">
+  <rect x="0.5" y="0.5" width="183" height="27" rx="3" fill="#261509" stroke="#8a5a24" stroke-width="1" />
+  <rect x="76" y="1" width="107" height="26" rx="2" fill="#784e19" />
+  <g transform="translate(9, 7)" fill="#f3d289">
+    <path d="M1 11.5L0 3.5l3.6 3L7 2l3.4 4.5 3.6-3-1 8H1Zm0 1.3h12v1.2H1v-1.2Z" />
+  </g>
+  <text x="50" y="17.8" text-anchor="middle" font-family="Verdana, Geneva, 'Segoe UI', sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#f5ebd6">LWSA</text>
+  <text x="129.5" y="17.8" text-anchor="middle" font-family="Verdana, Geneva, 'Segoe UI', sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#f3d289">KINGHOST</text>
+</svg>

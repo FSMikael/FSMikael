@@ -7,10 +7,8 @@
 <!-- CREDENCIAIS PRINCIPAIS -->
 <div align="center">
   <img src="./assets/badges/role.svg" height="28" alt="Role: Full Stack Dev" />
-  <img src="./assets/logos/lwsa.svg" height="28" alt="LWSA" />
-  <img src="./assets/logos/kinghost.svg" height="28" alt="KingHost" />
+  <img src="./assets/badges/kinghost-lwsa.svg" height="28" alt="LWSA: KingHost" />
   <img src="./assets/badges/aws.svg" height="28" alt="AWS: Cloud &amp; Gen AI" />
-  <img src="./assets/logos/senac.svg" height="28" alt="Senac" />
   <img src="./assets/badges/senac-ads.svg" height="28" alt="Senac: ADS 24-26" />
 </div>
 
